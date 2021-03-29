@@ -13,6 +13,12 @@
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
+### Model Associations:
+* Unique index on `[email]`
+* Migration `hasMany` `Bookings` association
+* Migration `hasMany` `Comments` association
+* Migration `hasMany` `Reviews` association
+
 ***
 
 ## Bookings
@@ -28,6 +34,9 @@
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
+### Model Associations:
+* Migration `belongsTo` `Users` association
+
 ## Pictures
 
 | Attribute Name | Attribute Type | Constraints
@@ -37,6 +46,10 @@
 | photoUrl | TEXT | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
+
+### Model Associations:
+* Migration `belongsTo` `Bookings` association
+
 
 ## Reviews
 
@@ -50,6 +63,11 @@
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
+### Model Associations:
+* Migration `belongsTo` `Users` association
+* Migration `belongsTo` `Bookings` association
+
+
 ## Comments
 
 | Attribute Name | Attribute Type | Constraints
@@ -60,6 +78,11 @@
 | content | text | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
+
+### Model Associations:
+* Migration `belongsTo` `Booking` association
+* Migration `belongsTo` `Users` association
+
 
 
 ***
