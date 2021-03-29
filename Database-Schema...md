@@ -36,6 +36,7 @@
 
 ### Model Associations:
 * Migration `belongsTo` `Users` association
+* Migration `hasMany` `Booking` association
 
 ## Pictures
 
@@ -84,9 +85,24 @@
 * Migration `belongsTo` `Users` association
 
 
+## States
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| stateName | String | Not Null |
+| capital | String | Not Null  |
+| bookingsId | text | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+
+### Model Associations:
+* Migration `hasMany` `Booking` association
+
 
 ***
 ## Visual Aid
-[![Bp-n-G-2.png](https://i.postimg.cc/WpSK8yYf/Bp-n-G-2.png)](https://postimg.cc/NL9pfdc1)
+[![Bp-n-G-3.png](https://i.postimg.cc/3x6VQDgM/Bp-n-G-3.png)](https://postimg.cc/WdGXMzWS)
 ***
 
