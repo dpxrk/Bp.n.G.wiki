@@ -110,7 +110,7 @@
 | id | integer | Primary Key, Not Null |
 | stateName | String | Not Null |
 | capital | String | Not Null  |
-| bookingsId | text | Not Null |
+| bookingId | Integer | ForeignKey Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
