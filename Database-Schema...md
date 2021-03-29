@@ -26,7 +26,6 @@
 | Price | Numeric | Not Null |
 | Description | Text | Not Null |
 | Address | Text | Not Null|
-| Pictures | Text | Not Null
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
