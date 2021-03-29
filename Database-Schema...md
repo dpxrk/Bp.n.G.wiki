@@ -16,6 +16,7 @@
 ### Model Associations:
 * Unique index on `[email]`
 * Migration `hasMany` `Bookings` association
+* Migration `hasMany` `Reservations` association
 * Migration `hasMany` `Comments` association
 * Migration `hasMany` `Reviews` association
 
