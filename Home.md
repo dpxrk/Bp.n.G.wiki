@@ -1,4 +1,14 @@
 Welcome to the Bp.n.G wiki!
 
 
-### This application is going to be designed for backpackers who want to plan out their trip all in one application.
+## [Feature List](https://github.com/dpxrk/Bp.n.G/wiki/feature-list)
+List of features needed for the minimum viable product
+
+## [User Stories](https://github.com/dpxrk/Bp.n.G/wiki)
+Layout of the site from the user's perspective
+
+## [Database Schema](https://github.com/dpxrk/Bp.n.G/wiki)
+Schema of the PostgreSQL database
+
+## [Frontend Routes](https://github.com/dpxrk/Bp.n.G/wiki)
+Routes that return an HTML page for user interaction
