@@ -1,7 +1,7 @@
 Welcome to the Bp.n.G wiki!
 
 
-## [Feature List](https://github.com/dpxrk/Bp.n.G/wiki/feature-list)
+## [Feature List](https://github.com/dpxrk/Bp.n.G/wiki/Feature-List..)
 List of features needed for the minimum viable product
 
 ## [User Stories](https://github.com/dpxrk/Bp.n.G/wiki)
