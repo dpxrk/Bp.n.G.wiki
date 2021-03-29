@@ -47,6 +47,7 @@
 | id | integer | Primary Key, Not Null |
 | userId | integer | Foreign Key, Not Null |
 | bookingId | integer | Foreign Key, Nullable |
+| numberOfStars | INTEGER | Not Null| 
 | content | text | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
