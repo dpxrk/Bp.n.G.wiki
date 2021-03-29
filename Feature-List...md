@@ -26,7 +26,7 @@
    * Discussion of two features that show off the team's technical abilities
    * Discussion of both challenges faced and the way the team solved them
    * Code snippets to highlight the best code
-## 8. Bonus - Implementing a google map
+## 8. Bonus - Implementing a google map API
    * Logged in users can view (highlighting a route) their trip on a map
    * Logged in users can search states by clicking on the map
 
