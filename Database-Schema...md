@@ -64,6 +64,6 @@
 
 ***
 ## Visual Aid
-[![Bp-n-G-1.png](https://i.postimg.cc/GpYVjh6k/Bp-n-G-1.png)](https://postimg.cc/DWvxvFvZ)
+[![Bp-n-G-2.png](https://i.postimg.cc/WpSK8yYf/Bp-n-G-2.png)](https://postimg.cc/NL9pfdc1)
 ***
 
