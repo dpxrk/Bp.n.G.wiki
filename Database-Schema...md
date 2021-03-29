@@ -65,6 +65,6 @@
 
 ***
 ## Visual Aid
-![Schema]
+[![Bp-n-G.png](https://i.postimg.cc/JzdMFnTv/Bp-n-G.png)](https://postimg.cc/hXxkzSR1)
 ***
 
