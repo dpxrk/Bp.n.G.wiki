@@ -37,6 +37,7 @@
 ### Model Associations:
 * Migration `belongsTo` `Users` association
 * Migration `hasMany` `Booking` association
+* Migration `hasMany` `Reservations` association
 
 ## Pictures
 
@@ -50,6 +51,20 @@
 
 ### Model Associations:
 * Migration `belongsTo` `Bookings` association
+
+
+## Reservations
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| bookingId | integer | foreign Key, not null|
+| reservedDates | Date | not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+### Model Associations:
+* Migration `belongsTo` `Booking` association
 
 
 ## Reviews
