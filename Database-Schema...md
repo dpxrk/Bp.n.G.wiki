@@ -36,6 +36,7 @@
 | id | integer | Primary Key, Not Null |
 | userId | integer | Foreign Key, Not Null |
 | bookingId | integer | Foreign Key, Not Null |
+| photoUrl | TEXT | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
