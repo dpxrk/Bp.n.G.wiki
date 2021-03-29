@@ -18,7 +18,7 @@ Route for the logged in user to search for bookings in the state
 ### `/:state_capital/:<booking_id>`
 Route that will show the user a specific booking in the given state
 
-### `/:checkout
+### `/:checkout`
 Route that will show finalized trip of multiple bookings
 
 ### `/:username`
