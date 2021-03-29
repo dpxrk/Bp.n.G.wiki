@@ -29,5 +29,6 @@
 ## 8. Bonus - Implementing a google map API
    * Logged in users can view (highlighting a route) their trip on a map
    * Logged in users can search states by clicking on the map
-
+## 9. Bonus - Messaging
+   * Logged in users can message with the host to communicate
 
