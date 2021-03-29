@@ -12,10 +12,10 @@
 * Route will display a search bar asking for "location, check in date, checkout, and guests"
 * Route will have a shopping cart form added on the side to check out specific states
 
-### `/<:state_capital>`
+### `/<:state>`
 * Route for the logged in user to search for bookings in the state
 
-### `/<:state_capital>/<int:booking_id>`
+### `/<:state>/<int:booking_id>`
 * Route that will show the user a specific booking in the given state
 
 ### `/checkout`
