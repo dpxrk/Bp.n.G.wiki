@@ -58,7 +58,8 @@
 |---|---|---|
 | id | integer | Primary Key, Not Null |
 | bookingId | integer | foreign Key, not null|
-| reservedDates | Date | not Null |
+| startDate | Date | Not Null |
+| endDate | Date | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
