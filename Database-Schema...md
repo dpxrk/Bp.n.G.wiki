@@ -36,7 +36,6 @@
 
 ### Model Associations:
 * Migration `belongsTo` `Users` association
-* Migration `hasMany` `Booking` association
 * Migration `hasMany` `Reservations` association
 
 ## Pictures
