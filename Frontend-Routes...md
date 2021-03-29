@@ -24,6 +24,8 @@
 ### `/<int:userId>/message`
 * Route that will allow the user to message the host
 
+### `/reservations`
+* Routes will be able to see previous, current, and future reservations; place to edit reservations
 
 
 
