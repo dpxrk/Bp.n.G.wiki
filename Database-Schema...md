@@ -1,1 +1,70 @@
-TBD..
+# Database Schema
+
+## Users
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| firstName | varchar | Not Null, 30 chars or less |
+| lastName | varchar | Not Null, 30 chars or less |
+| email | varchar | Not Null, Unique, 50 chars or less |
+| Host | Boolean | Default: False |
+| hashedPassword | string.binary | Not Null |
+| profileImage | text | Nullable |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+***
+
+## Bookings
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| Title | String (250) | Not Null |
+| userId | Integer | Foreign Key, Not Null |
+| Price | Numeric | Not Null |
+| Description | Text | Not Null |
+| Address | Text | Not Null|
+| Pictures | Text | Not Null
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+## Pictures
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| userId | integer | Foreign Key, Not Null |
+| bookingId | integer | Foreign Key, Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+## Reviews
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| userId | integer | Foreign Key, Not Null |
+| bookingId | integer | Foreign Key, Nullable |
+| content | text | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+## Comments
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| userId | integer | Foreign Key, Not Null |
+| reviewId | integer | Foreign Key, Not Null |
+| content | text | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+
+
+***
+## Visual Aid
+![Schema]
+***
+
