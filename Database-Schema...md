@@ -118,6 +118,6 @@
 
 ***
 ## Visual Aid
-[![Bp-n-G-3.png](https://i.postimg.cc/3x6VQDgM/Bp-n-G-3.png)](https://postimg.cc/WdGXMzWS)
+[![Bp-n-G-4.png](https://i.postimg.cc/FHk8N50C/Bp-n-G-4.png)](https://postimg.cc/SnqDfPTc)
 ***
 
