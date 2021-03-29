@@ -5,10 +5,10 @@
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
-| firstName | varchar | Not Null, 30 chars or less |
-| lastName | varchar | Not Null, 30 chars or less |
-| email | varchar | Not Null, Unique, 50 chars or less |
-| Host | Boolean | Default: False |
+| firstName | String(50) | Not Null, 30 chars or less |
+| lastName | String(50) | Not Null, 30 chars or less |
+| email | String (50) | Not Null, Unique, 50 chars or less |
+| Host | Boolean | Default: False, Nullable |
 | hashedPassword | string.binary | Not Null |
 | profileImage | text | Nullable |
 | createdAt | datetime | Not Null |
