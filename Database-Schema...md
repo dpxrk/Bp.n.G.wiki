@@ -57,6 +57,7 @@
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
+| userId | integer | foreign key, not null|
 | bookingId | integer | foreign Key, not null|
 | startDate | Date | Not Null |
 | endDate | Date | Not Null |
@@ -65,6 +66,7 @@
 
 ### Model Associations:
 * Migration `belongsTo` `Booking` association
+* Migration `belongsTo` `User` association
 
 
 ## Reviews
