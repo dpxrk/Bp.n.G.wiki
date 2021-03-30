@@ -122,6 +122,6 @@
 
 ***
 ## Visual Aid
-[![Bp-n-G-4.png](https://i.postimg.cc/FHk8N50C/Bp-n-G-4.png)](https://postimg.cc/SnqDfPTc)
+[![Bp-n-G-5.png](https://i.postimg.cc/Kvt9zrFP/Bp-n-G-5.png)](https://postimg.cc/fJT7qdVy)
 ***
 
