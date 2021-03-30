@@ -126,13 +126,6 @@
 ### Model Associations:
 * Migration `belongsToMany` `Booking` association
 
-## Amenities
-
-| Attribute Name | Attribute Type | Constraints
-|---|---|---|
-| id | integer | Primary Key, Not Null |
-| Amenity | String | Not Null |
-
 ## BookingsAmenitiesJoinTable
 
 | Attribute Name | Attribute Type | Constraints
