@@ -40,7 +40,7 @@
 * Migration `belongsTo` `States` association
 * Migration `belongsTo` `Users` association
 * Migration `hasMany` `Reservations` association
-* Migration `hasMany` `Amenities` association
+* Migration `belongsToMany` `Amenities` association
 
 ## Pictures
 
@@ -124,8 +124,22 @@
 | Amenity | String | Not Null |
 
 ### Model Associations:
-* Migration `belongsTo` `Booking` association
+* Migration `belongsToMany` `Booking` association
 
+## Amenities
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| Amenity | String | Not Null |
+
+## BookingsAmenitiesJoinTable
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| bookingId | integer | foreign Key, Not Null |
+| amenityId | integer | foreign Key, Not Null |
 
 ***
 ## Visual Aid
