@@ -31,11 +31,13 @@
 | userId | Integer | Foreign Key, Not Null |
 | Price | Numeric | Not Null |
 | Description | Text | Not Null |
+| stateId | Integer | Foreign Key, Not Null|
 | Address | Text | Not Null|
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
 ### Model Associations:
+* Migration `belongsTo` `States` association
 * Migration `belongsTo` `Users` association
 * Migration `hasMany` `Reservations` association
 
@@ -110,7 +112,6 @@
 | id | integer | Primary Key, Not Null |
 | stateName | String | Not Null |
 | capital | String | Not Null  |
-| bookingId | Integer | ForeignKey Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
