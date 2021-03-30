@@ -40,6 +40,7 @@
 * Migration `belongsTo` `States` association
 * Migration `belongsTo` `Users` association
 * Migration `hasMany` `Reservations` association
+* Migration `hasMany` `Amenities` association
 
 ## Pictures
 
@@ -115,9 +116,15 @@
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
+## Amenities
+
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| Amenity | String | Not Null |
 
 ### Model Associations:
-* Migration `hasMany` `Booking` association
+* Migration `belongsTo` `Booking` association
 
 
 ***
