@@ -8,6 +8,9 @@
 ### `/signup`
 * Route showing a form for new users sign up.
 
+### /explore
+* Route showing a map for new users to look for new bookings
+
 ### `/` (When user is authenticated)
 * Route will display a search bar asking for "location, check in date, checkout, and guests"
 * Route will have a shopping cart form added on the side to check out specific states
