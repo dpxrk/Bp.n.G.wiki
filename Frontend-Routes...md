@@ -8,7 +8,7 @@
 ### `/signup`
 * Route showing a form for new users sign up.
 
-### /explore
+### `/explore`
 * Route showing a map for new users to look for new bookings
 
 ### `/` (When user is authenticated)
